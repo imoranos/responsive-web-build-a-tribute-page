@@ -1,0 +1,129 @@
+body {
+    padding:0;
+    margin:0;   
+    color: #fbf2e9;
+    box-sizing: border-box;
+    font-size: 18px; 
+} 
+
+#main { 
+    justify-items: center;
+    text-align: center; 
+    font-family: 'Marcellus', serif;  
+    background-repeat: no-repeat;
+    background-attachment: fixed;  
+    /* background-image: url('https://www.pixelstalk.net/wp-content/uploads/image11/A-breathtaking-view-of-a-black-galaxy-surrounded-by-a-halo-of-interstellar-gas.jpg'); */
+    background-image: url('../images/galaxy.jpg');
+}
+
+.section {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;  
+    width: 100%;   
+    font-size:22px;
+}
+.section h1 { 
+    font-size: 7.5vw;
+    color:orange;
+    font-weight: 700;
+    margin:35px; 
+} 
+#sub-title {
+    font-size:26px;
+    color:#a8a49b;
+    margin: 20px 0;
+}
+
+#img-div {
+    display: flex;  
+    flex-direction: row;
+    justify-content: center; 
+    width: 90%;
+    max-width: 920px;
+    box-sizing: border-box;
+    gap: 30px;
+    align-items: center;
+    margin-top:20px
+ }
+#img-caption, #image {
+    width: 50%;
+    max-width: 100%;
+}
+
+#img-caption {  
+    text-align: justify;
+    font-size: 1.3rem; 
+    line-height: 30px;
+    font-style: italic;
+}
+.section-two {
+    background-image: linear-gradient(to bottom,
+    #00000000 0%,
+    #000000 10%);
+    padding-top: 15px;
+    width:100%; 
+    padding-bottom: 25px; 
+    font-size: 1.3rem;  
+    line-height: 30px; 
+    box-sizing: border-box;
+} 
+#tribute-info {
+    padding-top: 100px;
+    font-size: 30px;;
+}
+
+li {
+    border-bottom: 1px solid #a8a49b;
+    padding-bottom: 20px; 
+    list-style-image: url('images/atom.png'); 
+    box-sizing: border-box;
+}   
+
+ul {
+    padding-top: 20px;
+    margin-bottom: 5rem;
+}
+.content-one li{
+    width: 768px; 
+    max-width: 700px;
+    text-align: left;
+    margin: 20px auto ; 
+}
+.italic {
+    width: 70%;
+    margin: 0 auto ;
+}
+ 
+#footer-black {  
+    padding: 10px 30px;
+    background-color: #161616;  
+    display: flex;  
+    flex-direction: column;
+    align-items: center; 
+    font-family: 'Marcellus', serif; 
+}
+a {
+    color:#255253;
+    text-decoration: none;
+}
+
+/* responsive  */
+@media (max-width: 768px) {
+        #img-div { 
+        flex-direction: column;   
+        box-sizing: border-box;  
+        width: 100%;       
+    }
+    
+    #img-caption, #image,.content-one li {  
+        width:90%;   
+    } 
+
+    #img-caption, #footer-black { 
+        text-align: center;
+    } 
+     
+}
+ 
+ 
